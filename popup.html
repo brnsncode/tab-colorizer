@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      width: 240px;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #1a1a2e;
+      color: #e0e0e0;
+      margin: 0;
+    }
+    h2 {
+      margin: 0 0 12px 0;
+      font-size: 15px;
+      color: #fff;
+      text-align: center;
+    }
+    .colors-preview {
+      display: flex;
+      gap: 4px;
+      justify-content: center;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+    .color-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 2px solid rgba(255,255,255,0.2);
+    }
+    button {
+      display: block;
+      width: 100%;
+      padding: 8px 0;
+      margin-bottom: 8px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      transition: opacity 0.2s;
+    }
+    button:hover { opacity: 0.85; }
+    #toggleBtn {
+      background: #4ecca3;
+      color: #1a1a2e;
+    }
+    #toggleBtn.off {
+      background: #e74c3c;
+      color: #fff;
+    }
+    #colorizeBtn {
+      background: #3498db;
+      color: #fff;
+    }
+    .footer {
+      text-align: center;
+      font-size: 11px;
+      color: #888;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <h2>🎨 Tab Colorizer</h2>
+  <div class="colors-preview">
+    <div class="color-dot" style="background:#9e9e9e"></div>
+    <div class="color-dot" style="background:#8ab4f8"></div>
+    <div class="color-dot" style="background:#78d9ec"></div>
+    <div class="color-dot" style="background:#f48fb1"></div>
+    <div class="color-dot" style="background:#c58af9"></div>
+    <div class="color-dot" style="background:#81c995"></div>
+    <div class="color-dot" style="background:#fdd663"></div>
+    <div class="color-dot" style="background:#fcad70"></div>
+  </div>
+  <button id="toggleBtn">Enabled</button>
+  <button id="colorizeBtn">Colorize All Tabs</button>
+  <div class="footer">Cycles through 8 colours</div>
+  <script src="popup.js"></script>
+</body>
+</html>
